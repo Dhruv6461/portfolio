@@ -1,4 +1,5 @@
 {
+  "homepage": "https://Dhruv6461.github.io/interview",
   "name": "dhruv-agrawal-portfolio",
   "private": true,
   "version": "0.1.0",
@@ -6,7 +7,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "react": "^18.3.1",
